@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 3 - Table & Form</title>
+  <link rel="stylesheet" href="table-form.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <h1>Table and Form Example</h1>
+  </div>
+
+  <!-- Table Section -->
+  <div class="content">
+    <h2>Student Information Table</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Course</th>
+      </tr>
+      <tr>
+        <td>Ayan</td>
+        <td>20</td>
+        <td>Computer Science</td>
+      </tr>
+      <tr>
+        <td>Zarina</td>
+        <td>21</td>
+        <td>Information Systems</td>
+      </tr>
+      <tr>
+        <td>Adil</td>
+        <td>22</td>
+        <td>Software Engineering</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Form Section -->
+  <div class="content">
+    <h2>Registration Form</h2>
+    <form>
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="course">Select Course:</label><br>
+      <select id="course" name="course">
+        <option>Computer Science</option>
+        <option>Information Systems</option>
+        <option>Software Engineering</option>
+      </select><br><br>
+
+      <label>Year of Study:</label><br>
+      <input type="radio" name="year" value="1"> 1st Year
+      <input type="radio" name="year" value="2"> 2nd Year
+      <input type="radio" name="year" value="3"> 3rd Year
+      <input type="radio" name="year" value="4"> 4th Year<br><br>
+
+      <label>Interests:</label><br>
+      <input type="checkbox" name="interest" value="AI"> AI
+      <input type="checkbox" name="interest" value="Web"> Web Development
+      <input type="checkbox" name="interest" value="Data"> Data Science<br><br>
+
+      <input type="submit" value="Submit" class="btn">
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2025 Table & Form Page | All rights reserved</p>
+  </div>
+
+</body>
+</html>
